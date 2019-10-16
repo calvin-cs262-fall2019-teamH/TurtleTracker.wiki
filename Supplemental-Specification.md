@@ -18,6 +18,6 @@
 
 - Supportability
     - The mobile tracking app can be installed quickly and easily by users through the App Store and Google Play Store
-    - Hotfixes will a weekly occurrence to allow for quick updates and fixes to the app to ensure it is properly maintained and updated
+    - Hotfixes will be a weekly occurrence to allow for quick updates and fixes to the app to ensure it is properly maintained and updated
     - The features of the app—adding, updating, and searching turtles and turtle sightings—will be simple and will be continually tested by hand using a set of standardized tests
     - Response via email to the Calvin Eco Preserve will not exceed 48 hours the receiving time

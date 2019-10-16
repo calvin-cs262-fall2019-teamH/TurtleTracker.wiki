@@ -1,4 +1,4 @@
 * Design Models
   * [Domain Model](https://github.com/calvin-cs262-fall2019-teamH/TurtleTracker/wiki/Domain-Model)
-  * `UI Diagram`
+  * [UI Diagram](https://github.com/calvin-cs262-fall2019-teamH/TurtleTracker/wiki/UI-Diagram)
 * `Supplemental Specification`

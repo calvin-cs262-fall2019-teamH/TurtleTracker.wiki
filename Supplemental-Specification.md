@@ -1,6 +1,6 @@
 ## Supplemental Specification
 - Usability
-    - Typical users will be able to perform the basic tasks—adding turtle sighting, viewing turtles on the map, adding turtles, and searching turtles—in under five minutes without instruction in under two minutes
+    - Typical users will be able to perform the basic tasks—adding turtle sighting, viewing turtles on the map, adding turtles, and searching turtles—without instruction in under two minutes
     - The interface will be easy to use and navigate and the elements, such as buttons, headers, and error messages will be simple to learn and understand so that the basic tasks can be performed in under two minutes
     - Each page will have less than 8 elements to minimize the perceived workload for the user
 

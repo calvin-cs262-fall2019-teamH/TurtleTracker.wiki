@@ -1,11 +1,11 @@
-`
--- This SQL script builds a database to keep track of turtles and turtle sightings in the Calvin Ecopreserve
---
--- @author Shell Squad
--- @version October 26, 2019
---
-
-CREATE TYPE turtle_sex AS ENUM('male', 'female');
+~~~~--
+~~~~-- This SQL script builds a database to keep track of turtles and turtle sightings in the Calvin Ecopreserve
+~~~~--
+~~~~-- @author Shell Squad
+~~~~-- @version October 26, 2019
+~~~~--
+~~~~
+~~~~CREATE TYPE turtle_sex AS ENUM('male', 'female');
 CREATE TABLE turtle (
 	id integer PRIMARY KEY,
 	mark varchar(10),

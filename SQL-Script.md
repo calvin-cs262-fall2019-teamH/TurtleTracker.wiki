@@ -1,4 +1,4 @@
-`--
+`
 -- This SQL script builds a database to keep track of turtles and turtle sightings in the Calvin Ecopreserve
 --
 -- @author Shell Squad

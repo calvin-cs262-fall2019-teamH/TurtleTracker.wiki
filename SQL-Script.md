@@ -1,1 +1,0 @@
-[[https://github.com/calvin-cs262-fall2019-teamH/TurtleTracker/blob/master/postgresql/script.sql]]

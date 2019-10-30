@@ -1,9 +1,12 @@
 ~~~~
 -- This SQL script builds a database to keep track of turtles and turtle sightings in the Calvin Ecopreserve
+-- and populates the database with sample data
 --
 -- @author Shell Squad
--- @version October 26, 2019
+-- @version October 30, 2019
 --
+DROP TYPE IF EXISTS turtle_sex;
+DROP TABLE IF EXISTS turtle, sighting;
 
 CREATE TYPE turtle_sex AS ENUM('male', 'female');
 CREATE TABLE turtle (
@@ -23,7 +26,7 @@ CREATE TABLE sighting (
 
 INSERT INTO turtle VALUES (0, '3R', 'male');
 INSERT INTO turtle VALUES (1, '2L', 'female');
-INSERT INTO turtle VALUES (2, '1L', 'male')
+INSERT INTO turtle VALUES (2, '1L', 'male');
 
 INSERT INTO sighting VALUES (0, 0, '2019-10-26T02:15:31Z', 42.9313086715985, -85.58243000000002, 29, 'A sample sighting for turtle 0');
 INSERT INTO sighting VALUES (1, 0, '2019-10-26T03:18:09Z', 42.9320937253728, -85.58218392028273, 30, 'A second sample sighting for turtle 0');
@@ -33,13 +36,26 @@ INSERT INTO sighting VALUES (3, 2, '2019-10-26T07:36:53Z', 42.9342562436253, -85
 
 -- some example queries
 
-select * from turtle;
+-- retrieve list of all turtles (TurtleList component)
+SELECT * 
+FROM turtle;
 
-select * from sighting, turtle
-where turtle.ID = sighting.turtleID;
+-- retrieve the coordinates of all the sightings of a given turtle (MapView component in Turtle Profile)
+SELECT sighting.latitude, sighting.longitude
+FROM turtle, sighting
+WHERE turtle.id = sighting.turtle_id
+AND turtle.id = :id;
 
-select turtle.ID from turtle, sighting
-where turtle.ID = sighting.turtleID
-and sighting.carapace_length > 28
-and turtle.sex = 'male';
+-- retrieve the coordinates of all the most recent turtle sightings of all turtles (Points on MapView component)
+SELECT DISTINCT turtle.id, s1.latitude, s1.longitude
+FROM sighting s1, turtle, sighting s2
+WHERE turtle.ID = s1.turtle_id
+AND s1.time_seen > s2.time_seen;
+
+-- retrieve the IDs for male turtles with carapace lengths greater than 28 cm (Searching and/or filtering the TurtleList)
+SELECT DISTINCT turtle.ID 
+FROM turtle, sighting
+WHERE turtle.ID = sighting.turtle_id
+AND sighting.carapace_length > 28
+AND turtle.sex = 'male';
 ~~~~

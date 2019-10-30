@@ -30,6 +30,9 @@ INSERT INTO sighting VALUES (1, 0, '2019-10-26T03:18:09Z', 42.9320937253728, -85
 INSERT INTO sighting VALUES (2, 1, '2019-10-26T05:42:26Z', 42.9360273262836, -85.57836352739273, 25, 'A sample sighting for turtle 1');
 INSERT INTO sighting VALUES (3, 2, '2019-10-26T07:36:53Z', 42.9342562436253, -85.58038363535263, 28, 'A sample sighting for turtle 2');
 
+
+-- some example queries
+
 select * from turtle;
 
 select * from sighting, turtle

@@ -40,6 +40,6 @@ where turtle.ID = sighting.turtleID;
 
 select turtle.ID from turtle, sighting
 where turtle.ID = sighting.turtleID
-and sighting.carapace_length > 8
+and sighting.carapace_length > 28
 and turtle.sex = 'male';
 ~~~~

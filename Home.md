@@ -5,3 +5,4 @@
 * [Supplemental Specification](https://github.com/calvin-cs262-fall2019-teamH/TurtleTracker/wiki/Supplemental-Specification)
 * [Database Schema](https://github.com/calvin-cs262-fall2019-teamH/TurtleTracker/wiki/Database-Schema)
   * [SQL Script](https://github.com/calvin-cs262-fall2019-teamH/TurtleTracker/blob/master/postgresql/script.sql)
+* [User Test Report](https://github.com/calvin-cs262-fall2019-teamH/TurtleTracker/wiki/User-Test-Report)

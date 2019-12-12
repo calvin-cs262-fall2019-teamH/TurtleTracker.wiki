@@ -6,7 +6,16 @@
 From the user tests, we were able to find and address many bugs and other usability issues thanks to our user tester's help! A shortlist of future improvements includes:
 
 * increase the button sizes to improve visibility
+* allow the user to refresh the screen
 * change picture-taking for Android so users do get to the camera app
+* inform users when updates have been successfully submitted
+
+We've managed to:
+* increase the button sizes to improve visibility
+* allow the user to refresh the screen
+* change picture-taking for Android so users do get to the camera app
+
+and plan to in the future:
 * inform users when updates have been successfully submitted
 
 The full report can be found below.
